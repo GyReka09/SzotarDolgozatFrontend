@@ -24,8 +24,9 @@ function App() {
    setLoading(true);
     try{
       const {data} =await httpClient.get(`/words/${event.target.value}`);
-      if(event.target.value === 0){
+      if(event.target.value === "0"){
         await getWords();
+        return
       }else{
        setWordList(data);
       } }catch{

@@ -11,7 +11,7 @@ function Word({word}){
     }
 return(<div>
     <label htmlFor="">{word.english}</label>
-    <input  type="text" />
+    <input  type="text" value={value} onChange={(e) => setValue(e.target.value)} />
     <button onClick = {click}>Ellenőrzés</button>
     <div>{result}</div>
 
